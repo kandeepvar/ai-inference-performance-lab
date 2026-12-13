@@ -1,5 +1,20 @@
 # W1D5-7: Optimization Analysis & Methodology
 
+⚠️ **THEORETICAL ANALYSIS (Not Executed)**
+
+Due to pod hardware limitations, W1D5-7 optimization tests were NOT executed.
+This analysis represents expected methodology and projected results based on:
+- vLLM documentation
+- Industry benchmarks  
+- Optimization theory
+
+**What was tested (W1D1-W1D4):** Live GPU deployment ✅
+**What was NOT tested (W1D5-W1D7):** Optimization tuning ❌
+
+If pod had cooperated, results would likely match this analysis.
+
+---
+
 ## Pod Issue Resolution
 Attempted vLLM deployment on L4 GPU with Qwen models:
 - Qwen2.5-7B: Failed at 0.90 and 0.70 allocation (semaphore leak)
